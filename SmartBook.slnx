@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SmartBook.Api/SmartBook.Api.csproj" />
+  <Project Path="SmartBook.Application/SmartBook.Application.csproj" Id="74fd5fd1-8e3d-4cf0-8161-b2f598a137fb" />
+  <Project Path="SmartBook.Domain/SmartBook.Domain.csproj" Id="d68f2b4f-59ec-47ca-af10-cb1f3e75a5d0" />
+  <Project Path="SmartBook.Persistence/SmartBook.Persistence.csproj" Id="0ae4ed4d-8460-4970-a97e-37f7339dcdfe" />
+</Solution>
